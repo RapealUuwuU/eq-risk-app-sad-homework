@@ -16,6 +16,8 @@
 | 作業 3 | 功能性與非功能性需求、使用案例圖與使用案例 | [hw3.md](hw3.md) |
 | 作業 4 | UML 類別圖、循序圖、活動圖（三個使用案例） | [hw4.md](hw4.md) |
 | 補充 | 系統架構、ECB、狀態圖、元件圖、部署圖 | [uml-extra.md](uml-extra.md) |
+| 作業 6 | 螢幕設計分鏡板、輸入欄位與驗證規則 | [hw6.md](hw6.md) |
+| 作業 7 | 資料庫設計 ERD（邏輯對照） | [hw7.md](hw7.md) |
 
 ---
 
@@ -148,11 +150,11 @@
 
 ## 簡報
 
-[3 分鐘系統展示簡報（PPTX）](slides/eq-risk-app-3min-demo.pptx)：5 張上台頁，加上附錄的 UML 圖解。
+[3 分鐘系統展示簡報（PPTX）](slides/3分鐘展示_臺灣地震風險評估APP.pptx)：5 張上台頁，加上附錄的 UML 圖解。期末報告簡報（10 頁）見 slides/ 資料夾。
 
 ## 資料來源
 
 - 中央氣象署、USGS 的地震資料（模型輸入，來源標示於 APP 的 ⓘ 頁）
 - 地圖底圖：OpenStreetMap、CARTO 等（APP 內另有標示）
 
-> 本 repo 只放作業說明、圖與簡報，不含 APP 原始碼與資料檔。
+> 本 repo 放作業說明、圖與簡報。APP 原始碼在 https://github.com/RapealUuwuU/eqrisk-app （建立中），資料檔不含於此。
