@@ -157,4 +157,4 @@
 - 中央氣象署、USGS 的地震資料（模型輸入，來源標示於 APP 的 ⓘ 頁）
 - 地圖底圖：OpenStreetMap、CARTO 等（APP 內另有標示）
 
-> 本 repo 放作業說明、圖與簡報。APP 原始碼在 https://github.com/RapealUuwuU/eqrisk-app （建立中），資料檔不含於此。
+> 本 repo 放作業說明、圖與簡報。APP 原始碼在 https://github.com/RapealUuwuU/eqrisk-app ，資料檔不含於此。
