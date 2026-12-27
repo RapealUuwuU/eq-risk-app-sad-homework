@@ -158,3 +158,20 @@
 - 地圖底圖：OpenStreetMap、CARTO 等（APP 內另有標示）
 
 > 本 repo 放作業說明、圖與簡報。APP 原始碼在 https://github.com/RapealUuwuU/eqrisk-app ，資料檔不含於此。
+
+## 期末報告筆記（notes/）
+
+期末口頭報告的準備筆記，含簡報逐頁講解、講義問答與速成整理：
+
+- [簡報逐頁白話講解](notes/簡報逐頁白話講解.md)
+- [別人怎麼做](notes/別人怎麼做.md)
+- [別人怎麼做-討論區實查](notes/別人怎麼做-討論區實查.md)
+- [NotebookLM問答集](notes/NotebookLM問答集.md)
+- [NotebookLM學到什麼](notes/NotebookLM學到什麼.md)
+- [Gemini問答-不死板版](notes/Gemini問答-不死板版.md)
+- [自想三問題](notes/自想三問題.md)
+- [SAD速成筆記](notes/SAD速成筆記.md)
+
+## 程式碼
+
+APP 原始碼 repo：<https://github.com/RapealUuwuU/eqrisk-app>
